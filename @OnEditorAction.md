@@ -16,5 +16,5 @@ public boolean onEditorAction(KeyEvent event) {
 }
 ```
 
-## More information about return
+## More information
 * [TextView.setOnEditorActionListener](http://developer.android.com/reference/android/widget/TextView.html#setOnEditorActionListener(android.widget.TextView.OnEditorActionListener))
