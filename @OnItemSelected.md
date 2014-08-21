@@ -6,9 +6,9 @@ This annotation will trigger an event when an AbsListView (ListView, GridView...
 The annotation must be:
 
 ```groovy
-@OnItemSelected(value=R.id.my_view, method="OnItemSelected.Method.ITEM_SELECTED)
+@OnItemSelected(value=R.id.my_view, method=OnItemSelected.Method.ITEM_SELECTED)
 // or
-@OnItemSelected(value=R.id.my_view, method="OnItemSelected.Method.NOTHING_SELECTED)
+@OnItemSelected(value=R.id.my_view, method=OnItemSelected.Method.NOTHING_SELECTED)
 ```
 
 ## How to use
