@@ -28,5 +28,4 @@ The method should be this way (the method and variable names can be changed):
 public void onItemSelected(int position) {
     Toast.makeText(this, "Item $position selected", Toast.LENGTH_SHORT).show();
 }
-
 ```
