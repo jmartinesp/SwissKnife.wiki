@@ -48,7 +48,7 @@ public void onItemSelected(AdapterView adapterView) {
 }
 ```
 
-Also, you can't just use any combination of parameters you want on the method. Each annotation has its compatible method declarations. You can see more in [each annotation's wiki page](./Annotations-List).
+Also, you can't just use any combination of parameters you want on the method. Each annotation has its compatible method declarations. You can see more in each annotation's wiki page.
 
 # Injecting Views and Listeners
 
