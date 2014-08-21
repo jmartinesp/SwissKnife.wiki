@@ -4,6 +4,8 @@ SwissKnife is a multi-purpose library based -only in behavior, not in code- on o
 
 A *Swiss army Knife* is like a *[Dagger](https://github.com/square/dagger)*, but although it may be less sharp, it can be more handy :wink:.
 
+<div align="center"><img src="http://i.imgur.com/LS9oHYV.png"></div>
+
 This library **is only compatible with [Groovy](http://groovy.codehaus.org/)** language as it uses its Ast processing to generate the final code. If you don't use *Groovy* on your Android projects yet, you can find some info about how to use it [here](https://github.com/melix/groovy-android-gradle-plugin). 
 
 Don't be afraid of using Groovy, Android Studio supports it really well, its syntax is almost the same as Java's, it's compatible with Dalvik and ART and can be mixed with your existing Java code. Also, most times turning a Java class into a Groovy one is as easy as changing the file extension from *.java* to *.groovy*.
@@ -75,3 +77,9 @@ SwissKnife.inject(this, getView());
 ```
 
 This means that injection can be used on any class and is done on runtime, so you can choose when you want that injection to happen.
+
+# About method declaration:
+
+As stated before, annotated method declarations can't be anything you want, as this library uses reflection to call them and must have a specified argument structure. To see compatible declarations with each annotation, please visit their wiki pages.
+
+Also, as I realized this was difficult to remember, I started working on an IntelliJ Plugin which creates the annotations, the declarations and imports the needed classes for you. You can find it [here](./SwissKnife-IDEA-Plugin).
