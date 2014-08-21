@@ -36,6 +36,12 @@ public void onClick() {
     Toast.makeText(this, "Button clicked", Toast.LENGTH_SHORT).show();
 }
 
+// You can provide a list of ids here, too
+@OnClick([R.id.button_1, R.id.button_2])
+public void onClick(View v) {
+    Toast.makeText(this, "Button $v.text clicked", Toast.LENGTH_SHORT).show();
+}
+
 @OnItemSelected(value=R.id.list, method="OnItemSelected.Method.NOTHING_SELECTED")
 public void onItemSelected(AdapterView adapterView) {
     Toast.makeText(this, "Nothing selected", Toast.LENGTH_SHORT).show();
