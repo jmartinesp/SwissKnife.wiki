@@ -13,8 +13,8 @@ The method should be this way (the method and variable names can be changed):
 ```groovy
 
 @OnItemClick(R.id.list)
-public void onItemSelected(int position) {
-    Toast.makeText(this, "Item $position selected", Toast.LENGTH_SHORT).show();
+public void onItemClick(int position) {
+    Toast.makeText(this, "Item $position clicked", Toast.LENGTH_SHORT).show();
 }
 
 ```
