@@ -51,3 +51,4 @@ After this little edits, you're ready to start using Groovy in your Android deve
 
 # References
 * [Groovy Android Gradle Plugin](https://github.com/melix/groovy-android-gradle-plugin)
+* [Cedric Champeau's Grooid post](http://melix.github.io/blog/2014/06/grooid.html)
