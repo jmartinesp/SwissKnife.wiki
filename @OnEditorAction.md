@@ -1,4 +1,4 @@
-This annotation will trigger an event when a TextView receives an action such as pressing ENTER key or a custom action on the keyboard. More info [here](http://developer.android.com/reference/android/widget/TextView.html#setOnEditorActionListener%28android.widget.TextView.OnEditorActionListener%29).
+This annotation will trigger an event when a TextView receives an action such as pressing ENTER key or a custom action on the keyboard.
 
 ## How to use
 The method should be this way:
@@ -15,3 +15,6 @@ public boolean onEditorAction(KeyEvent event) {
     return false;
 }
 ```
+
+## More information about return
+* [TextView.setOnEditorActionListener](http://developer.android.com/reference/android/widget/TextView.html#setOnEditorActionListener(android.widget.TextView.OnEditorActionListener))
