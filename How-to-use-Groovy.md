@@ -10,7 +10,7 @@ So, do you want to use it on your Android application development? Here's how.
 First of all, Android Studio has native Groovy support, so here you don't really have to do anything.
 You'll only need to create your new Class files as a .groovy file, instead of a Java class (you could define your own template).
 
-# Android development
+# Gradle
 In order to make Android Studio compile your Android Groovy code, you will need a plugin which is under development.
 You will have to make a few changes at your build.gradle files:
 
