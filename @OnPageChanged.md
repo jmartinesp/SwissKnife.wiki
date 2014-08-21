@@ -26,10 +26,8 @@ The method should be this way (the method and variable names can be changed):
 ### Example
 
 ```groovy
-
 @OnPageChanged(value=R.id.list, method=OnPageChanged.Method.PAGE_SELECTED)
 public void onPageSelected(int position) {
     Toast.makeText(this, "Current page: $position", Toast.LENGTH_SHORT).show();
 }
-
 ```
