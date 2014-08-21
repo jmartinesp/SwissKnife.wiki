@@ -11,10 +11,8 @@ The method should be this way (the method and variable names can be changed):
 ### Example
 
 ```groovy
-
 @OnItemClick(R.id.list)
 public void onItemClick(int position) {
     Toast.makeText(this, "Item $position clicked", Toast.LENGTH_SHORT).show();
 }
-
 ```
