@@ -6,7 +6,7 @@ A *Swiss army Knife* is like a *[Dagger](https://github.com/square/dagger)*, but
 
 This library **is only compatible with [Groovy](http://groovy.codehaus.org/)** language as it uses its Ast processing to generate the final code. If you don't use *Groovy* on your Android projects yet, you can find some info about how to use it [here](https://github.com/melix/groovy-android-gradle-plugin). 
 
-Don't be afraid to use Groovy, Android Studio supports it really well, its syntax is almost the same as Java's, it's compatible with Dalvik and ART and can be mixed with your existing Java code. Also, most times turning a Java class into a Groovy one is as easy as changing the file extension from *.java* to *.groovy*.
+Don't be afraid of using Groovy, Android Studio supports it really well, its syntax is almost the same as Java's, it's compatible with Dalvik and ART and can be mixed with your existing Java code. Also, most times turning a Java class into a Groovy one is as easy as changing the file extension from *.java* to *.groovy*.
 
 # How to use the annotations
 
@@ -42,4 +42,4 @@ public void onItemSelected(AdapterView adapterView) {
 }
 ```
 
-Also, you can't just use any combination of parameters you want on the method. Each annotation has its compatible method declarations. You can see more in each annotation's wiki page.
+Also, you can't just use any combination of parameters you want on the method. Each annotation has its compatible method declarations. You can see more in [each annotation's wiki page](./Annotations-List).
