@@ -14,5 +14,4 @@ public boolean onTouch(MotionEvent event) {
     Toast.makeText(this, "Button touched, action: $event.action", Toast.LENGTH_SHORT).show();
     return false;
 }
-
 ```
