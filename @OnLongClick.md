@@ -16,7 +16,6 @@ public boolean onLongClick() {
     Toast.makeText(this, "Button long clicked", Toast.LENGTH_SHORT).show();
     return true;
 }
-
 ```
 
 ## More information about return
