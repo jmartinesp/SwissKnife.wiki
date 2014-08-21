@@ -14,5 +14,4 @@ public boolean onEditorAction(KeyEvent event) {
     Toast.makeText(this, "Editor action received", Toast.LENGTH_SHORT).show();
     return false;
 }
-
 ```
