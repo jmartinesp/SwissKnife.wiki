@@ -1,4 +1,4 @@
-This annotation will trigger an event when a View (for example, a Button) receives a Long Click.
+This annotation will trigger an event when a View (for example, a Button) is long-clicked.
 
 ## How to use
 The method should be this way:
