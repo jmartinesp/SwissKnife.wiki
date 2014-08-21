@@ -48,3 +48,6 @@ dependencies{
 ```
 
 After this little edits, you're ready to start using Groovy in your Android development.
+
+# References
+* [Groovy Android Gradle Plugin](https://github.com/melix/groovy-android-gradle-plugin)
