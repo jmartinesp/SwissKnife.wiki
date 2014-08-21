@@ -78,7 +78,7 @@ SwissKnife.inject(this, getView());
 
 This means that injection can be used on any class and is done on runtime, so you can choose when you want that injection to happen.
 
-# About method declaration:
+# Method declaration and Intellij IDEA Plugin:
 
 As stated before, annotated method declarations can't be anything you want, as this library uses reflection to call them and must have a specified argument structure. To see compatible declarations with each annotation, please visit their wiki pages.
 
