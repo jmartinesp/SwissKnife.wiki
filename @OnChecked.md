@@ -12,6 +12,7 @@ The method should be this way:
 @OnChecked(R.id.radio_button)
 public public boolean onChecked(CompoundButton button, boolean checked) {
     Toast.makeText(this, "Button checked: $checked", Toast.LENGTH_SHORT).show();
+    return false;
 }
 
 ```
