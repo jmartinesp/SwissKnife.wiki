@@ -68,4 +68,4 @@ And in a Fragment, it would be:
 SwissKnife.inject(this, getView());
 ```
 
-This means that injection can be used on any class and is made on execution time, so you can choose when you want that injection to be done.
+This means that injection can be used on any class and is done on execution time, so you can choose when you want that injection to happen.
