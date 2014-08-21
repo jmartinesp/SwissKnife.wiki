@@ -13,5 +13,4 @@ The method should be this way:
 public void onClick() {
     Toast.makeText(this, "Button clicked", Toast.LENGTH_SHORT).show();
 }
-
 ```
