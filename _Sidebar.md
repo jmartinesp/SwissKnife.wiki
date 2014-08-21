@@ -1,1 +1,15 @@
-* Veamos
+# Annotations List
+
+* [@OnClick]()
+* [@OnLongClick]()
+* [@OnItemClick]()
+* [@OnItemLongClick]()
+* [@OnItemSelected]()
+* [@OnChecked]()
+* [@OnFocusChanged]()
+* [@OnTouch]()
+* [@OnPageChanged]()
+* [@OnTextChanged]()
+* [@OnEditorAction]()
+* [@OnUIThread]()
+* [@OnBackground]()
