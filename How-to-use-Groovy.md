@@ -12,7 +12,7 @@ You'll only need to create your new Class files as a .groovy file, instead of a 
 
 # Gradle
 In order to make Android Studio compile your Android Groovy code, you will need a plugin which is under development.
-You will have to make a few changes at your build.gradle files:
+You will have to make a few changes at your module's build.gradle:
 
 
 **build.gradle**
