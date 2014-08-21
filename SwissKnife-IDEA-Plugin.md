@@ -1,4 +1,4 @@
-You can find it [on JetBrains Plugin Repo](http://plugins.jetbrains.com/plugin/7538?pr=) or use the [uploaded version](/Arasthel/SwissKnife/blob/master/SwissKnifePlugin.zip).
+You can find it [on JetBrains Plugin Repo](http://plugins.jetbrains.com/plugin/7538?pr=).
 
 Using the plugin is really simple. You just have to install it, go to a Groovy class and open *Generate menu*. There, you will find this:
 
