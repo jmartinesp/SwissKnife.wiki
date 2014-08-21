@@ -1,4 +1,4 @@
-You can find it [here](empty).
+You can find it [here](/SwissKnifePlugin.zip).
 
 Using the plugin is really simple. You just have to install it, go to a Groovy class and open *Generate menu*. There, you will find this:
 
