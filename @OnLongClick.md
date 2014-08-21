@@ -10,7 +10,6 @@ The method should be this way:
 ### Example
 
 ```groovy
-
 @OnLongClick(R.id.button)
 public boolean onLongClick() {
     Toast.makeText(this, "Button long clicked", Toast.LENGTH_SHORT).show();
