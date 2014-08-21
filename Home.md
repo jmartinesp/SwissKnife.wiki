@@ -43,3 +43,29 @@ public void onItemSelected(AdapterView adapterView) {
 ```
 
 Also, you can't just use any combination of parameters you want on the method. Each annotation has its compatible method declarations. You can see more in [each annotation's wiki page](./Annotations-List).
+
+# Injecting Views and Listeners
+
+To make those annotations work, **both view injection and listener injection**, you will need to tell your class to use SwissKnife. You can do it like this:
+
+```groovy
+// Inject an Activity or a View in which "findViewById()" method is accesible
+SwissKnife.inject(Object objectInjected);
+
+// If you are using a Fragment or want to inject a View's children into any object, you use this
+SwissKnife.inject(Object objectInjected, View viewToInject);
+```
+
+For example, in an Activity, you would do it like this:
+
+```groovy
+SwissKnife.inject(this);
+```
+
+And in a Fragment, it would be:
+
+```groovy
+SwissKnife.inject(this, getView());
+```
+
+This means that injection can be used on any class and is made on execution time, so you can choose when you want that injection to be done.
