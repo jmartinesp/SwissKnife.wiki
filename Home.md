@@ -44,7 +44,7 @@ public void onClick(View v) {
     Toast.makeText(this, "Button $v.text clicked", Toast.LENGTH_SHORT).show();
 }
 
-@OnItemSelected(value=R.id.list, method="OnItemSelected.Method.NOTHING_SELECTED")
+@OnItemSelected(value=R.id.list, method=OnItemSelected.Method.NOTHING_SELECTED)
 public void onItemSelected(AdapterView adapterView) {
     Toast.makeText(this, "Nothing selected", Toast.LENGTH_SHORT).show();
 }
