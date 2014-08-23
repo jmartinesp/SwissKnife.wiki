@@ -4,7 +4,13 @@ You've made some research, and seen how awesome it is.
 So, do you want to use it on your Android application development? Here's how.
 
 > ### ALERT
-> Right now, Groovy only works on Android 4.2+
+> If you try to start some Activities which aren't annotated with ``@CompileStatic``you will probably get some StackOverflow errors as Groovy support for Android is still on a beta stage. Please add this annotation to all your Activities like this:
+
+```groovy
+@CompileStatic
+public class MyActivity extends Activity {
+...
+```
 
 # Android Studio
 First of all, Android Studio has native Groovy support, so here you don't really have to do anything.
