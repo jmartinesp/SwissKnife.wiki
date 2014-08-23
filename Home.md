@@ -6,9 +6,13 @@ A *Swiss army Knife* is like a *[Dagger](https://github.com/square/dagger)*, but
 
 <div align="center"><img src="http://i.imgur.com/LS9oHYV.png"></div>
 
-This library **is only compatible with [Groovy](http://groovy.codehaus.org/)** language as it uses its Ast processing to generate the final code. If you don't use *Groovy* on your Android projects yet, you can find some info about how to use it [here](https://github.com/melix/groovy-android-gradle-plugin). 
+This library **is only compatible with [Groovy](http://groovy.codehaus.org/)** language as it uses its Ast processing to generate the final code. If you don't use *Groovy* on your Android projects yet, you can find some info about how to use it [here](https://github.com/melix/groovy-android-gradle-plugin).
 
 Don't be afraid of using Groovy, Android Studio supports it really well, its syntax is almost the same as Java's, it's compatible with Dalvik and ART and can be mixed with your existing Java code. Also, most times turning a Java class into a Groovy one is as easy as changing the file extension from *.java* to *.groovy*.
+
+### Important
+
+This library **only works on versions >= Android 4.0**. In lower versions as *2.3.7* it won't crash, but the library won't be able to inject anything as there will be some Reflection errors I'm still trying to solve.
 
 # How to use the annotations
 
