@@ -7,7 +7,7 @@ If you try to use ProGuard on a project that uses *SwissKnife*, you will see how
 ProGuard **shrinks** all unused methods by default from your code. As most methods are called using Reflection, ProGuard just assumes that they are never called at all and shrinks them automatically, making you app not work anymore. To fix this, you must put this code on your **proguard-rules.pro**:
 
 ```
-# Groovy stuff so compiler doesn't complain
+# Groovy stuff so the compiler doesn't complain
 -dontwarn org.codehaus.groovy.**
 -dontwarn groovy**
 -keep class org.codehaus.groovy.vmplugin.**
