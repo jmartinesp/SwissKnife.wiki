@@ -49,7 +49,7 @@ android {
 }
 
 dependencies{
-    compile 'org.codehaus.groovy:groovy:2.4.0-beta-1:grooid'
+    compile 'org.codehaus.groovy:groovy:2.4.0-beta-3:grooid'
 }
 ```
 
