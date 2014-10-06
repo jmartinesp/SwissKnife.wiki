@@ -34,3 +34,24 @@ In case your variable is not one of the types that can be written to a Bundle, t
 Of course, it supports Parcelable objects (also arrays and ArrayLists).
 
 Make sure you check the sample for more examples.
+
+##Views
+
+`@SaveInstance` can also be used to save the state of views. Though Android usually will do that automatically *if the view has an id*, you can still use this annotation to force that restoration or use it on views without id.
+
+```groovy
+@SaveInstance
+TextView myTextView;
+
+@Override
+public void onCreate(Bundle savedInstanceState){
+    // Your previous code
+    if(savedInstanceState == null) {
+         // If the Activity recreates, myTextView will retain the "Hey!" text
+         myTextView.setText("Hey!")
+    }
+    SwissKnife.restoreState(this, savedInstanceState)
+}
+```
+
+How is this done? Every view has two methods, `onSaveInstanceState()` and `onRestoreInstanceState(Parcelable)` in which they will store their state when called. Usually those methods are called from their containing Activities and Fragments as they are destroyed and recreated when their homonymous methods are called. SwissKnife just forces those calls when needed.
