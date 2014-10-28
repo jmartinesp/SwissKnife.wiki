@@ -12,7 +12,7 @@ Don't be afraid of using Groovy, Android Studio supports it really well, its syn
 
 ### Important
 
-This library **only works on versions >= Android 4.0**. In lower versions as *2.3.7* it won't crash, but the library won't be able to inject anything as there will be some Reflection errors I'm still trying to solve.
+As of *Groovy 2.4.0 beta 3*, anything compiled using API 21 won't be able to run fine on <4.4.4 if you use Bundles -which you probably do-.
 
 # How to use the annotations
 
