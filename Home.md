@@ -10,10 +10,6 @@ This library **is only compatible with [Groovy](http://groovy.codehaus.org/)** l
 
 Don't be afraid of using Groovy, Android Studio supports it really well, its syntax is almost the same as Java's, it's compatible with Dalvik and ART and can be mixed with your existing Java code. Also, most times turning a Java class into a Groovy one is as easy as changing the file extension from *.java* to *.groovy*.
 
-### Important
-
-As of *Groovy 2.4.0 beta 3*, anything compiled using API 21 won't be able to run fine on <4.4.4 if you use Bundles -which you probably do-.
-
 # How to use the annotations
 
 SwissKnife is heavily based on annotations. Most annotations will need only one parameter named **value** which can be a View id or a list of ids. When it's the only annotation parameter, the "value=" part can be ignored.
