@@ -4,8 +4,12 @@ You've made some research, and seen how awesome it is.
 So, do you want to use it on your Android application development? Here's how.
 
 # Android Studio
-First of all, Android Studio has native Groovy support, so here you don't really have to do anything.
-You'll only need to create your new Class files as a .groovy file, instead of a Java class (you could define your own template).
+First of all, Android Studio has native Groovy support, so here you don't really have to add anything.
+
+###IMPORTANT
+Every Groovy class or Java class which references a Groovy one must be inside of `src/main/groovy` instead of `src/main/java`.
+
+To add a Groovy class you'll only need to create your new Class files as a .groovy file, instead of a Java class (you could define your own template).
 
 # Gradle
 In order to make Android Studio compile your Android Groovy code, you will need a plugin which is under development.
@@ -22,13 +26,13 @@ buildscript {
         jcenter()
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:0.12.+'
-        classpath 'me.champeau.gradle:gradle-groovy-android-plugin:0.3.0'
+        classpath 'com.android.tools.build:gradle:1.0.0'
+        classpath 'org.codehaus.groovy:gradle-groovy-android-plugin:0.3.5'
     }
 }
 
 apply plugin: 'com.android.application'
-apply plugin: 'me.champeau.gradle.groovy-android'
+apply plugin: 'groovyx.grooid.groovy-android'
 
 android {
     ...
@@ -40,7 +44,7 @@ android {
 }
 
 dependencies{
-    compile 'org.codehaus.groovy:groovy:2.4.0-beta-3:grooid'
+    compile 'org.codehaus.groovy:groovy:2.4.0-rc-2:grooid'
 }
 ```
 
