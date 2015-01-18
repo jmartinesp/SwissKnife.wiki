@@ -19,7 +19,7 @@ Also, it will create a `MyClass.Creator` class which will implement `Parcelable.
 Just add `@Parcelable` annotation to the class you want to use as a Parcelable object.
 
 > ### What about circular dependencies?
-> Even having only a few classes, you can end up having circular dependencies, where having two parcelable classes A and B, A contains a B instance and A contains a B instance. If you used @Parcelable with them both your app would go crazy while trying to save them as it will end on a never-ending cycle. What to do here? Use `exclude` parameter on the annotation.
+> Even having only a few classes, you can end up having circular dependencies, where having two parcelable classes A and B, A contains a B instance and B contains an A instance. If you used @Parcelable with them both your app would go crazy while trying to save them as it will end on a never-ending cycle. What to do here? Use `exclude` parameter on the annotation.
 
 ## Exclude some properties
 
