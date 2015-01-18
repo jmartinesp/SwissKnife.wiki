@@ -14,3 +14,4 @@
 * [@OnUIThread](https://github.com/Arasthel/SwissKnife/wiki/@OnUIThread)
 * [@OnBackground](https://github.com/Arasthel/SwissKnife/wiki/@OnBackground)
 * [@SaveInstance](https://github.com/Arasthel/SwissKnife/wiki/@SaveInstance)
+* [@Parcelable](https://github.com/Arasthel/SwissKnife/wiki/@Parcelable)
