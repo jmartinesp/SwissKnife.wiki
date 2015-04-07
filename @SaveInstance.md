@@ -1,5 +1,5 @@
 This annotation will help you to reduce your persistance code.
-It has two sepparated behaviours: When it's applied to Views, and when it's not.
+It has two separated behaviours: When it's applied to Views, and when it's not.
 
 Instead of having to override the onSaveInstanceState method, add everything to the Bundle, check if the savedInstanceState was null at the onCreate... you can simplify it by only annotating a variable with @SaveState.
 
