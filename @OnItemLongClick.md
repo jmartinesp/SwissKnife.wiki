@@ -13,8 +13,9 @@ The method should be this way (the method and variable names can be changed):
 
 ```groovy
 @OnItemLongClick(R.id.list)
-public void onItemLongClick(int position) {
-    Toast.makeText(this, "Item $position long-clicked", Toast.LENGTH_SHORT).show();
+public boolean onItemLongClick(int position) {
+    Toast.makeText(this, "Item $position long-clicked", Toast.LENGTH_SHORT).show()
+    return true
 }
 ```
 
